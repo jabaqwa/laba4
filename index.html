@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer sience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">Комп’ютерні науки </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="types.html">Галузі</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="video-gallery.html">Відео</a></li>
+                <li><a href="extra.html">Реєстрація</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="parallax">
+        <section class="parallax__header">
+            <div class="parallax__visuals">
+                <div class="parallax__black-line-overflow"></div>
+                <div data-parallax-layers class="parallax__layers">
+                    <img src="city\1.png" loading="eager" width="800" data-parallax-layer="1" alt="" class="parallax__layer-img">
+                    <img src="city\2.png" loading="eager" width="800" data-parallax-layer="2" alt="" class="parallax__layer-img">
+                    <img src="city\3.png" loading="eager" width="800" data-parallax-layer="3" alt="" class="parallax__layer-img">
+                    <img src="city\4.png" loading="eager" width="800" data-parallax-layer="4" alt="" class="parallax__layer-img">
+                    <img src="city\5.png" loading="eager" width="800" data-parallax-layer="5" alt="" class="parallax__layer-img">
+    
+                    <div data-parallax-layer="8" class="parallax__header">
+                        <h2 class="parallax__title">Комп’ютерні науки</h2>
+                    </div>
+                </div>
+                <div class="parallax__fade"></div>
+            </div>
+        </section>
+        <section class="parallax__content">
+        </section>
+    </div>
+    <section class="info-section">
+        <div class="info-content">
+            <h2 style="color: #ff8e4a;;">Що таке Комп’ютерні науки?</h2>
+        <p>
+            Комп’ютерні науки (наука про дані) – це міждисциплінарна галузь, яка поєднує методи аналізу, статистики, програмування та машинного навчання для роботи з даними. Вона допомагає знаходити закономірності, робити прогнози та приймати обґрунтовані рішення на основі великої кількості інформації.
+        </p>
+        <p>   
+            Основні складові Комп’ютерні науки:<br><br>
+            Комп’ютерні науки є невід’ємною частиною сучасної авіатехніки, оскільки більшість процесів у<br>
+            літаку керуються програмними системами. Вони використовуються в авіоніці для обробки даних з<br>
+            датчиків, навігації, зв’язку та керування польотом у реальному часі. Завдяки системам fly-by-wire<br>
+            команди пілота аналізуються комп’ютером, що підвищує безпеку та зменшує вплив людського фактора.<br>
+            Комп’ютерні науки також застосовуються під час проєктування літаків через моделювання та симуляції,<br>
+            а ще в діагностиці й технічному обслуговуванні для прогнозування несправностей. У підсумку<br>
+            вони роблять авіатехніку більш безпечною, надійною та ефективною.<br></p> 
+
+            <p>Комп’ютерні науки активно застосовується у фінансах, медицині, маркетингу, кібербезпеці, штучному інтелекті та багатьох інших сферах.
+        </p>
+    </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Комп’ютерні науки</p>
+        <p>виконав студент групи 3КН-25 Перепелюк Дмитро</p>
+    </footer>
+    <h2 color="white">Джерела</h2>
+    <p>https://uk.wikipedia.org/wiki/Авіація</p>
+    <p>https://dzudzylo.com/aviatsiya/rol-kompjuteriv-u-polioti-suchasnyh-tsyvilnyh-litakiv.html</p>
+    <p>https://www.sinsmarts.com/uk/blog/the-application-and-influence-of-industrial-computers-in-uav-technology/?srsltid=AfmBOoqhWGcTVWvZ8OxIzoJlwrkMB-FfY7t1WF71tOnX-kRGy6sglRh5</p>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+    <script src="parallax.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>

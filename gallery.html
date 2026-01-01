@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+          background-image: url('back.jpg');
+          background-repeat: no-repeat;
+          background-size: cover;
+        }
+        body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit;
+    filter: blur(10px);
+    z-index: -1;
+}
+      </style>
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">Комп’ютерні науки</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="types.html">Галузі</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="video-gallery.html">Відео</a></li>
+                <li><a href="extra.html">Реєстрація</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+    <button class="slider-btn" id="prevBtn">←</button>
+    <div class="slider-container">
+        
+        
+        <div class="slider-wrapper">
+            <div class="slider" id="slider">
+                <img src="gallery\5.jpg" class="slide" alt="Image 5">
+                <img src="gallery\3.webp" class="slide" alt="Image 3">
+                <img src="gallery\2.webp" class="slide" alt="Image 2">
+                <img src="gallery\1.jpg" class="slide" alt="Image 1">
+                <img src="gallery\4.jpg" class="slide" alt="Image 4">
+                <img src="gallery\6.webp" class="slide" alt="Image 6">
+                <img src="gallery\7.jpg" class="slide" alt="Image 7">
+            </div>
+        </div>
+        
+        
+    </div>
+        <button class="slider-btn" id="nextBtn">→</button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="scroll.js"></script>
+    <script src="menu.js"></script>
+     <div>
+        <img width="300" height="300" src="gallery\22.jfif" alt="Image 3" class="bubu">
+        <img width="300" height="300" src="gallery\33.jpg" alt="Image 2" class="bubu">
+        <img width="300" height="300" src="gallery\55.jfif" alt="Image 1" class="bubu">
+    </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видео галерея</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+          background-image: url('back.jpg');
+          background-repeat: no-repeat;
+          background-size: cover;
+          align-items:last baseline;
+        }
+        body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit;
+    filter: blur(10px);
+    z-index: -1;
+        }
+.video-gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    margin: 100px;
+}
+.video-item {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+    cursor: pointer;
+    object-fit: cover;
+}
+.video-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+      </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">Комп’ютерні науки</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="types.html">Галузі</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="video-gallery.html">Відео</a></li>
+                <li><a href="extra.html">Реєстрація</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+    <div class="video-gallery">
+        <iframe width="760" height="415" src="https://www.youtube.com/embed/JL_grPUnXzY?si=izp1Cm6C4qhi1DkY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="760" height="415" src="https://www.youtube.com/embed/9R3X0JoCLyU?si=Fnk2KvYJR2RIPMgY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="760" height="415" src="https://www.youtube.com/embed/dcXqhMqhZUo?si=4NSp7P8KgVBunNWT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="760" height="415" src="https://www.youtube.com/embed/RBSUwFGa6Fk?si=Um9rHiGOjjXSy-j8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>        
+<script src="menu.js"></script>
+</body>
+</html>
